@@ -14,7 +14,7 @@ This project was developed as a learning exercise to understand and practice the
 
 ## Live Demo
 
-Try the app here: [weather-app-psi-six-43.vercel.app](https://weather-app-psi-six-43.vercel.app/)
+[View the live demo here.](https://weather-app-psi-six-43.vercel.app/)
 
 ## Features
 
