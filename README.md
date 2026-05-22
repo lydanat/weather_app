@@ -12,6 +12,10 @@ This project was developed as a learning exercise to understand and practice the
 - Handling user input and events
 - Responsive design and layout
 
+## Live Demo
+
+Try the app here: [weather-app-psi-six-43.vercel.app](https://weather-app-psi-six-43.vercel.app/)
+
 ## Features
 
 - Search for current weather by city name
